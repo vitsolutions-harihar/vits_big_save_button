@@ -1,0 +1,40 @@
+/* Colors are CSS variables, set at runtime from Settings > Big Save Button.
+   The fallbacks below are the defaults. */
+
+.o_big_save_btn,
+.o_big_discard_btn {
+    padding: 8px 14px !important;
+    border-radius: 8px !important;
+    margin-right: 6px;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    line-height: normal !important;
+    display: inline-flex !important;
+    align-items: center;
+    gap: 6px;
+    transition: filter 0.2s ease, box-shadow 0.2s ease;
+}
+
+.o_big_save_btn {
+    --vits-bg: var(--vits-save-bg, #6fcf8a);
+    background-color: var(--vits-bg) !important;
+    border: 1px solid color-mix(in srgb, var(--vits-bg) 70%, black) !important;
+    color: var(--vits-save-text, #ffffff) !important;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.18) !important;
+
+    &:hover {
+        filter: brightness(0.9);
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25) !important;
+    }
+}
+
+.o_big_discard_btn {
+    --vits-bg: var(--vits-discard-bg, #ff6b6b);
+    background-color: var(--vits-bg) !important;
+    border: 1px solid color-mix(in srgb, var(--vits-bg) 70%, black) !important;
+    color: var(--vits-discard-text, #ffffff) !important;
+
+    &:hover {
+        filter: brightness(0.9);
+    }
+}

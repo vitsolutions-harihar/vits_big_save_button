@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_big_save" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.vits.big.save</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="95"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Big Save Button" string="Big Save Button"
+                     name="vits_big_save_button" groups="base.group_system">
+                    <block title="Save Button" name="vits_big_save_block">
+                        <setting string="Background color" help="Color of the Save button.">
+                            <field name="big_save_bg_color" widget="color"/>
+                        </setting>
+                        <setting string="Text / icon color" help="Color of the text and icon on the Save button.">
+                            <field name="big_save_text_color" widget="color"/>
+                        </setting>
+                    </block>
+                    <block title="Discard Button" name="vits_big_discard_block">
+                        <setting string="Background color" help="Color of the Discard button.">
+                            <field name="big_discard_bg_color" widget="color"/>
+                        </setting>
+                        <setting string="Text / icon color" help="Color of the text and icon on the Discard button.">
+                            <field name="big_discard_text_color" widget="color"/>
+                        </setting>
+                    </block>
+                    <block title="Reset" name="vits_big_save_reset_block">
+                        <setting string="Default colors" help="Go back to the original green / red colors.">
+                            <button name="action_big_save_reset_colors" type="object"
+                                    string="Reset to default colors" class="btn-link"
+                                    icon="oi-arrow-right"/>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>

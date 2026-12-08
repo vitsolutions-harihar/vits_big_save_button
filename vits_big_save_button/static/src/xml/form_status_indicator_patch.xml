@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-inherit="web.FormStatusIndicator" t-inherit-mode="extension">
+        <!-- Save button (colors come from CSS variables set from Settings) -->
+        <xpath expr="//button[hasclass('o_form_button_save')]" position="attributes">
+            <attribute name="class">btn btn-primary o_form_button_save o_big_save_btn</attribute>
+        </xpath>
+        <xpath expr="//button[hasclass('o_big_save_btn')]" position="inside">
+            <span class="ms-2">Save</span>
+        </xpath>
+
+        <!-- Discard button -->
+        <xpath expr="//button[hasclass('o_form_button_cancel')]" position="attributes">
+            <attribute name="class">btn btn-secondary o_form_button_cancel o_big_discard_btn</attribute>
+        </xpath>
+        <xpath expr="//button[hasclass('o_big_discard_btn')]" position="inside">
+            <span class="ms-2">Discard</span>
+        </xpath>
+    </t>
+</templates>
