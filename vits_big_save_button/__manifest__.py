@@ -29,7 +29,7 @@ Features
     """,
     "author": "Virupaksha IT Solutions",
     "maintainer": "Virupaksha IT Solutions",
-    "website": "https://virupakshaitsolutions.in",
+    "website": "support@virupakshaitsolutions.in",
     "depends": ["web"],
     "data": [
         "views/res_config_settings_views.xml",
