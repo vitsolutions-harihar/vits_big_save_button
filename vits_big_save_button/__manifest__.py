@@ -1,6 +1,6 @@
 {
     "name": "Save & Discard Button Color - Big Save Button",
-    "version": "18.0.1.0.0",
+    "version": "19.0.1.0.0",
     "category": "Extra Tools",
     "summary": "Change Save and Discard button color in Odoo 18 forms. Bigger, clearer form buttons with a colour picker in Settings.",
     "description": """
